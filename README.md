@@ -21,9 +21,8 @@ Built core infrastructure for a **Customer Data Platform (CDP)** and CRM platfor
 - Built an **Email Marketing Engine** with Design → Content orchestration and Brand Kit management.
 - Integrated **OCR-based Business Card ingestion** for automated entity extraction.
 - Designed a unified **Social Media Hub** for multi-platform scheduling.
-- Worked with **Claude Code** and **Cursor** as part of AI-assisted development workflows.
 
-`Next.js` `TypeScript` `React` `Tailwind CSS` `Shadcn UI` `Node.js` `PostgreSQL` `Redis` `WebSockets` `AI/LLMs`
+`Next.js` `TypeScript` `React` `Tailwind CSS` `Shadcn UI` `WebSockets` `AI/LLMs`
 
 ### Deep Learning Engineer Intern @ CMRL
 **Mar 2024 – May 2024 · Chennai, India**
