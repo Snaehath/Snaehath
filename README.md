@@ -127,39 +127,50 @@ Offline-first hydration tracker designed around performance and seamless local p
 
 ---
 
-### 📰 [ReadHub Ecosystem](https://snaehath.github.io/portfolio)
+### 📰 [ReadHub Ecosystem](https://github.com/Snaehath/readhub-frontend)
 
 Cross-platform AI-powered reading and content discovery platform.
 
-- 🤖 Gemini-powered content summarization
-- 🧠 **RAG-based AI storyteller** maintaining narrative consistency
-- 📱 High-performance React Native mobile application
-- 🔐 JWT-based RBAC and persistent Zustand state
-- 🌍 Generative trend simulation for future-scenario headlines
-- ⚡ Rendering and API optimizations delivering **3× faster content consumption**
+* 🤖 Gemini-powered content summarization
+* 🧠 **RAG-based AI storyteller** maintaining narrative consistency
+* 📱 High-performance React Native mobile application
+* 🔐 JWT-based RBAC and persistent Zustand state
+* 🌍 Generative trend simulation for future-scenario headlines
+* ⚡ Rendering and API optimizations delivering **3× faster content consumption**
+
+**Repositories:**
+
+* [Frontend](https://github.com/Snaehath/readhub-frontend)
+* [Backend](https://github.com/Snaehath/readhub-backend)
+* [Mobile](https://github.com/Snaehath/ReadHub_Mobile)
 
 `Next.js` `React Native` `TypeScript` `Gemini AI` `RAG` `PostgreSQL` `Zustand`
 
 ---
 
-### 🤖 PromptSmith
+### 🤖 [PromptSmith](https://github.com/Snaehath/Prompt_Smith-Frontend)
 
 A high-fidelity prompt engineering workstation for multi-stage generative AI workflows.
 
 **Intent → Blueprint → Synthesis**
 
+**Repositories:**
+
+* [Frontend](https://github.com/Snaehath/Prompt_Smith-Frontend)
+* [Backend](https://github.com/Snaehath/Prompt_Smith-Backend)
+
 `Next.js` `TypeScript` `Radix UI` `Tailwind CSS`
 
 ---
 
-### 🖥️ Byte Workspace Assistant
+### 🖥️ [Byte Workspace Assistant](https://github.com/Snaehath/Byte)
 
 A local-first developer workspace assistant focused on speed and low resource consumption.
 
-- 📋 Native clipboard indexing
-- ⚡ Instant keybinding actions
-- 🧠 Local LLM embeddings
-- 💾 Low-memory architecture
+* 📋 Native clipboard indexing
+* ⚡ Instant keybinding actions
+* 🧠 Local LLM embeddings
+* 💾 Low-memory architecture
 
 `Rust` `Tauri v2` `LLM Embeddings`
 
