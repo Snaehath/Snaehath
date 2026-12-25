@@ -163,7 +163,7 @@ A high-fidelity prompt engineering workstation for multi-stage generative AI wor
 
 ---
 
-### 🖥️ [Byte Workspace Assistant](https://github.com/Snaehath/Byte)
+### 🖥️ [Byte Desktop Assistant](https://github.com/Snaehath/Byte)
 
 A local-first developer workspace assistant focused on speed and low resource consumption.
 
